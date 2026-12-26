@@ -1,10 +1,14 @@
-# Enterprise OSPF + Centralized DHCP
+# Enterprise Network Design and Implementation Using OSPF and Centralized DHCP
 
 ## Project Overview
 
-This project demonstrates an enterprise-style routed network built in EVE-NG using Cisco IOS routers. It uses OSPF as the dynamic routing protocol and a centralized DHCP server to provide IP addressing to clients across multiple LANs.
+This project demonstrates the design and implementation of a multi-router enterprise network using Cisco IOS routers in EVE-NG.
 
-The project demonstrates routing configuration, OSPF neighbor formation, DHCP relay, centralized address allocation, and end-to-end connectivity testing.
+The network uses Open Shortest Path First (OSPF) as its dynamic routing protocol to establish routing between multiple LANs. A centralized DHCP server provides automatic IP address allocation to clients across the network using DHCP relay agents.
+
+The topology consists of four interconnected routers, three client LANs, and a centralized DHCP server. OSPF Area 0 enables dynamic route exchange, while DHCP relay allows clients on remote LANs to obtain IP addresses from the central server.
+
+The project focuses on enterprise network architecture, dynamic routing, centralized IP address management, and end-to-end connectivity verification.
 
 ## Objectives
 
