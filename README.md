@@ -10,6 +10,9 @@ The topology consists of four interconnected routers, three client LANs, and a c
 
 The project focuses on enterprise network architecture, dynamic routing, centralized IP address management, and end-to-end connectivity verification.
 
+**Project Status:** Completed  
+**Environment:** EVE-NG
+
 ## Objectives
 
 - Build a four-router enterprise topology.
